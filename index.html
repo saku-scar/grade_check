@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html>
+  <head>
+    <title>Grade Checker</title>
+    <link rel="stylesheet" href="style.css">
+  </head>
+
+  <body>
+    <h1>Grade Checker</h1>
+
+    <p>Choose your course and enter your score.</p>
+
+    <label>Course</label>
+    <select id="course" onchange="showRequirement()">
+      <option value="COMP101">COMP101</option>
+      <option value="MATH102">MATH102</option>
+      <option value="ENGL100">ENGL100</option>
+    </select>
+    <p id="requirement"></p>
+
+    <label>Score</label>
+    <input id="score" type="number" placeholder="Enter your score">
+
+    <button onclick="checkGrade()">Check Grade</button>
+
+    <h2 id="result"></h2>
+
+    <script src="script.js"></script>
+  </body>
+</html>
